@@ -11,5 +11,4 @@ public record PhotoDTO(
         @NotBlank
         @Size(min = 5, max = 200)
         String descripcion) {
-
 }
